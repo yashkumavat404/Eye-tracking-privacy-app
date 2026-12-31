@@ -83,18 +83,28 @@ python app.py
 - Browser permission for webcam access must be allowed.
 - For best results, keep your face centered and screen directly ahead.
 
-## dashboard
-Run the new dashboard like this:
+## Dashboard Testing
+
+Run the desktop dashboard from the project directory:
+
+```powershell
 cd "D:\CODEX\Privacy app"
 .\.venv\Scripts\python.exe privacy_dashboard.py
-Then test these in order:
-Open the dashboard and check that all pages load.
-Toggle Privacy Mode from the Dashboard page.
-Try the hotkey: Ctrl + Alt + P.
-Go to Calibration and click Start Calibration.
-Adjust radius from Dashboard or Display and confirm the spotlight changes.
-Right-click the tray icon and test Open Dashboard, Toggle Privacy Mode, and Quit.
-If it fails to open, run this once:
+```
+
+Then test these steps in order:
+
+1. Open the dashboard and check that all pages load.
+2. Toggle Privacy Mode from the Dashboard page.
+3. Try the hotkey: Ctrl + Alt + P.
+4. Go to Calibration and click Start Calibration.
+5. Adjust radius from Dashboard or Display and confirm the spotlight changes.
+6. Right-click the tray icon and test Open Dashboard, Toggle Privacy Mode, and Quit.
+
+If the dashboard fails to open, reinstall the project dependencies and try again:
+
+```powershell
 cd "D:\CODEX\Privacy app"
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe privacy_dashboard.py
+```
